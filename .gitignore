@@ -1,0 +1,6 @@
+.venv/
+.cache/
+.idea/
+__pycache__/
+artifacts/*.pt
+artifacts/*.docx
